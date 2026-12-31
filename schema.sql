@@ -3,6 +3,7 @@ CREATE TABLE sensor_data (          -- 센서 값
     farm_id      TEXT,
     measured_at  TIMESTAMP,
     temp_in      REAL,              -- 내부 온도
+    temp_out     REAL,              -- 외부 온도
     humidity     REAL,              -- 내부 습도
     solar        REAL,              -- 일사량
     fan          REAL,              -- 환기팬 작동 값
